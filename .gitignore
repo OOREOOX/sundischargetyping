@@ -30,5 +30,3 @@ server/*.db
 .env.local
 .env.production
 
-# Firebase config (add manually after setup)
-src/utils/firebase.js
